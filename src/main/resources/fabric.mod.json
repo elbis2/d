@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "duvarhighlight",
+  "version": "${version}",
+  "name": "Duvar Highlight & Parkour",
+  "description": "Ekstra bagimlilik gerektirmeyen parlak blok kenar vurgusu ve yan duvar parkur tirmanis modu.",
+  "authors": [
+    "Hakan"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.hakan.duvar.DuvarHighlightMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
